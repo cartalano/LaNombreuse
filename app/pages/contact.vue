@@ -53,12 +53,8 @@ const contact = {
   des besoins et des projets à venir - qu’il s’agisse de sous-traitance,
   de commandes spécifiques ou d’initiatives culturelles à imaginer ensemble.
 </p>
-
-<a href="mailto:lanombreuse@gmail.com">
-  lanombreuse@gmail.com
-</a>
     <h3>Ils nous font confiance</h3>
-      La Royale Union Saint-Gilloise - La Concertation - L’ISELP - Arts & Marges - Face_B - Wolubilis - Centre culturel Jacques Franck - L’Union Foundation - La commune de Saint - Gilles - La Clairière - Le Parc National Entre-Sambre-et-Meuse - La Brique - Les Festivals de Wallonie 
+      La Royale Union Saint-Gilloise - La Concertation - L’ISELP - Arts & Marges - Face_B - Wolubilis - Centre culturel Jacques Franck - L’Union Foundation - La commune de Saint - Gilles - La Clairière - Le Parc National Entre-Sambre-et-Meuse - La Brique - Les Festivals de Wallonie - Le Pianofabriek - MJ 88 - Centre d'Art Diaphane - Kultur Lx
     </div>
 
     <section class="card">
