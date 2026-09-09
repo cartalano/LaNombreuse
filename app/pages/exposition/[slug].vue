@@ -237,16 +237,17 @@ function fmtRange(period?: { startDate?: string; endDate?: string }) {
   }
 
   .main-gallery {
-    flex: 1 1 55%;
+    flex: 0 0 30%;
+    max-width: 30%;
   }
 
   .body {
-    flex: 1 1 45%;
+    flex: 1;
+    min-width: 0;
     max-width: none;
-    margin-left: 24px;
+    margin-left: 0;
   }
 
-  /* Galerie des fichiers en 2 colonnes sur la largeur du wrap */
   .files-gallery {
     grid-template-columns: 1fr 1fr;
   }

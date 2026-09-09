@@ -12,16 +12,52 @@ const contact = {
 <template>
   <main class="wrap">
     <div class="intro">
+      <h2>Présentation</h2>
+      Créé en 2020 par 10 photographes, La Nombreuse n'est ni une galerie ni un espace d'exposition classique,
+       mais un lieu polymorphe dédié tant à la création photographique qu'aux projets culturels, artistiques et participatifs. 
+       Sa finalité ? Rendre la photographie accessible à toutes et tous en l'utilisant comme outil d'émancipation et de confiance en soi, 
+       afin d'explorer avec les publics les possibilités infinies du médium photographique.
+      <h2> Vision </h2> 
+      Faire de la photographie un outil de lien, d'émancipation et de confiance, pour un impact positif durable sur la société.
      <h2> Missions </h2>
-      Située au 42 rue du Fort, l’ASBL La Nombreuse n’est ni une galerie ni un “white cube”, 
-      mais un espace polymorphe dédié à la création photographique, conventionné depuis 2025 par la Fédération Wallonie-Bruxelles
-       et soutenu par la Commission communautaire française depuis sa création en 2020. 
-      <h2> Espace de services</h2> 
-      En parallèle, La Nombreuse est aussi un espace de services.
-      Grâce à ses membres, elle répond à des commandes en photographie événementielle, d’entreprise, d’architecture, ainsi qu’en reproduction d’œuvres d’art, photographie culinaire et photographie de presse.
-      Les membres mutualisent également du matériel et des ressources afin d’accompagner tout lieu, institution ou personne à la recherche d’un soutien logistique pour la post-production de fichiers, le tirage, la scénographie, le montage d’exposition ou encore l’animation d’ateliers photographiques pour adultes et jeunes publics.
-      Ouverte aux collaborations, La Nombreuse reste à l’écoute des demandes, des besoins et des projets à venir — qu’il s’agisse de sous-traitance, de commandes spécifiques ou d’initiatives culturelles à imaginer ensemble.
-      <h3> Ils nous ont fait confiance :</h3> 
+        <ul class="missions">
+          <li>
+            Diffuser et produire le travail de photographes et artistes, via des expositions,
+            des conférences, des projets & des événements courts ouverts à toutes et tous.
+          </li>
+
+          <li>
+            Transmettre des clés de compréhension et de lecture des images aux publics scolaires;
+            aux jeunes et moins jeunes, y compris dans des contextes où la culture n'entre que
+            rarement (institutions publiques de protection de la jeunesse, foyers, maisons de
+            jeunes, de quartiers).
+          </li>
+
+          <li>
+            Faire dialoguer la photographie avec d'autres disciplines, via des moments rencontres
+            pluridisciplinaires reliant artistes et personnes issues des domaines de l'enseignement,
+            de la santé, des sciences sociales, des sciences humaines, histoire, des sciences
+            politiques (...).
+          </li>
+
+          <li>
+            Soutenir les auteur·es de la photographie contemporaine en Fédération Wallonie Bruxelles,
+            par une rémunération juste, l'accès à un atelier de post production, le partage de
+            compétences et la mise en réseau.
+          </li>
+        </ul>
+      <h2>Envie de collaborer ?</h2>
+
+<p>
+  Ouverte aux collaborations, La Nombreuse reste à l’écoute des demandes,
+  des besoins et des projets à venir - qu’il s’agisse de sous-traitance,
+  de commandes spécifiques ou d’initiatives culturelles à imaginer ensemble.
+</p>
+
+<a href="mailto:lanombreuse@gmail.com">
+  lanombreuse@gmail.com
+</a>
+    <h3>Ils nous font confiance</h3>
       La Royale Union Saint-Gilloise - La Concertation - L’ISELP - Arts & Marges - Face_B - Wolubilis - Centre culturel Jacques Franck - L’Union Foundation - La commune de Saint - Gilles - La Clairière - Le Parc National Entre-Sambre-et-Meuse - La Brique - Les Festivals de Wallonie 
     </div>
 
@@ -83,6 +119,25 @@ const contact = {
   background: #fff;
 
 }
+
+.missions {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+.missions li {
+  position: relative;
+  padding-left: 14px;
+  margin-bottom: 4px;
+}
+
+.missions li::before {
+  content: "-";
+  position: absolute;
+  left: 0;
+}
+
 @media (min-width: 900px) {
   .card { grid-template-columns: 1fr 1.1fr; align-items: start; }
 }
