@@ -27,6 +27,9 @@ const logos = [
   { url: '/cocof.png', alt: 'COCOF' },
   { url: '/ASAP_Logo.jpg', alt: 'ASAP' },
   { url: '/incidence2.png', alt: 'Incidence' },
+  { url: '/galibo-noir-blanc.png', alt: 'Galibo' },
+  { url: '/loterie-nationale-noir-blanc.png', alt: 'Loterie Nationale' },
+  
 ]
 </script>
 
